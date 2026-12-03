@@ -24,14 +24,15 @@ My goal is to strengthen my programming, problem-solving and data analysis skill
 
 ## Progress Tracker
 
-| Day | Topic | Status |
+| Day | Project | Status |
 |-----|-------|--------|
-| 01 | Python Fundamentals | Completed ✅ |
+| 01 | Career Profile Generator | Completed ✅ |
+| 02 | Retail Sales Calculator | Completed ✅ |
 
 ## Learning Progress
 
 - Start date: 26 November 2026
-- Days completed: 1/100
+- Days completed: 2/100
 
 ## About Me
 
