@@ -19,6 +19,16 @@ appropriate customer retention recommendations.
 | Monthly Charges | Greater than R800 | 2 |
 | Complaints | 3 or more | 3 |
 
+Maximum possible risk score: 10 points.
+
+## Risk Classification
+
+| Risk Score | Risk Category |
+|---|---|
+| 0-3 | Low Risk |
+| 4-6 | Medium Risk |
+| 7-10 | High Risk |
+
 ## Learning Outcome
 
 This project strengthened my understanding of Python
