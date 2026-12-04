@@ -28,11 +28,13 @@ My goal is to strengthen my programming, problem-solving and data analysis skill
 |-----|-------|--------|
 | 01 | Career Profile Generator | Completed ✅ |
 | 02 | Retail Sales Calculator | Completed ✅ |
+| 03 | customer churn risk assessment system | Completed ✅ |
+
 
 ## Learning Progress
 
 - Start date: 26 November 2026
-- Days completed: 2/100
+- Days completed: 3/100
 
 ## About Me
 
